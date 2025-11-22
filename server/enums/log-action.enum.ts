@@ -1,0 +1,4 @@
+export enum LogActionEnum {
+  TASK_CREATED = "TASK_CREATED",
+  TASK_COMPLETED = "TASK_COMPLETED",
+}
