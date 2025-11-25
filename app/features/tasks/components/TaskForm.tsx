@@ -3,7 +3,7 @@
 import { createTask } from "@/server/actions/create-task.action";
 import { CreateTaskInputDto, TaskDto } from "@/server/dto/task.dto";
 import { Button, DatePicker, Form, Input } from "antd";
-import dayjs from "dayjs";
+import dayjs, { Dayjs } from "dayjs";
 import { useMemo } from "react";
 
 type Props = {
@@ -14,7 +14,7 @@ export default function TaskForm({ task, afterSubmit }: Props) {
   const initialData = useMemo(
     () => ({
       description: task.description || "",
-      startDate: dayjs(task.startDate),
+      startDate: dayjs(dayjs(task.startDate).format("YYYY-MM-DD")),
     }),
     [task]
   );
@@ -47,6 +47,11 @@ export default function TaskForm({ task, afterSubmit }: Props) {
         label="Start Date"
         name="startDate"
         rules={[{ required: true }]}
+        getValueFromEvent={(value: Dayjs) => {
+          // TODO: Implement any logic for manipulating the date value if needed
+
+          return value ? value : null;
+        }}
       >
         <DatePicker />
       </Form.Item>

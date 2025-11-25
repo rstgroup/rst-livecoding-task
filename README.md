@@ -1,4 +1,12 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Zadanie (livecoding)
+
+Zadanie będzie dotyczyło dat i stref czasowych.
+
+Jeśli korzystasz z innej przeglądarki niz Google Chrome, sprawdź w jaki sposób możesz tam zmienić strefę czasową do testów. Np. dla Google Chrome mozna to zrobić tak jak zostało to opisane tutaj:
+https://www.browserstack.com/guide/change-time-zone-in-chrome-for-testing
+
+Jeśli na liście dostępnych stref czasowych nie masz strefy czasowej UTC+12, to dodaj taką, np.:
+Chukotka (lat. 64,44; long. 177,31; Asia/Anadyr; ru-RU)
 
 ## Getting Started
 
